@@ -1,0 +1,10 @@
+# File produced by AccuTrans 3D
+
+newmtl Manhattan
+  Ns 39.1
+  d 1.0
+  illum 2
+  Kd 0.2039 0.0745 0.0392
+  Ka 0.2039 0.0745 0.0392
+  Ks 0.898 0.898 0.898
+  map_Kd E:\PINE5R~3.jpg

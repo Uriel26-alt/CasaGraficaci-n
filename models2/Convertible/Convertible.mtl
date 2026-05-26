@@ -1,0 +1,8 @@
+newmtl Convertible_mat1
+illum 2
+Ka 1.00 1.00 1.00
+Kd 1.00 1.00 1.00
+Ks 0.30 0.30 0.30
+Tf 1.00 1.00 1.00
+map_Kd Convertible_BaseColor.png
+Ni 1.00
